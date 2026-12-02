@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="340" height="200" viewBox="0 0 340 200" font-family="'Segoe UI', Ubuntu, Sans-Serif">
   <rect x="0.5" y="0.5" width="339" height="199" rx="6" fill="#ffffff" stroke="#e4e2e2" stroke-opacity="1.00"/>
-  <text x="20" y="30" font-size="15" font-weight="600" fill="#0366d6">Contributions (all time)</text>
+  <text x="20" y="30" font-size="15" font-weight="600" fill="#0366d6">Monthly Contributions (all time)</text>
   <line x1="28" y1="45" x2="28" y2="150" stroke="#586069"/>
   <line x1="24" y1="150" x2="28" y2="150" stroke="#586069"/>
   <text x="22" y="153" font-size="10" fill="#586069" text-anchor="end">0</text>

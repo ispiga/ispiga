@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="200" viewBox="0 0 340 200" font-family="'Segoe UI', Ubuntu, Sans-Serif">
+  <rect x="0.5" y="0.5" width="339" height="199" rx="6" fill="#ffffff" stroke="#e4e2e2" stroke-opacity="1.00"/>
+  <text x="20" y="30" font-size="15" font-weight="600" fill="#0366d6">Outside PRs (last year)</text>
+  <text x="110" y="64" font-size="24" font-weight="700" fill="#40c463" text-anchor="middle">0</text>
+  <text x="110" y="80" font-size="10" fill="#586069" text-anchor="middle">Merged</text>
+  <text x="230" y="64" font-size="24" font-weight="700" fill="#40c463" text-anchor="middle">—</text>
+  <text x="230" y="80" font-size="10" fill="#586069" text-anchor="middle">Merge rate</text>
+  <text x="170" y="100" font-size="10" fill="#586069" text-anchor="middle">0 opened · 0 closed · 1 open · merged in 0 repos</text>
+</svg>

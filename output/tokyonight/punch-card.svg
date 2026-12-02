@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="200" viewBox="0 0 340 200" font-family="'Segoe UI', Ubuntu, Sans-Serif">
+  <rect x="0.5" y="0.5" width="339" height="199" rx="6" fill="#1a1b27" stroke="#1a1b27" stroke-opacity="1.00"/>
+  <text x="20" y="30" font-size="15" font-weight="600" fill="#70a5fd">Punch Card (last year, UTC+1)</text>
+  <text x="34" y="52" font-size="10" fill="#bf91f3" text-anchor="end">Sun</text>
+  <circle cx="42" cy="48" r="3.53" fill="#bf91f3"><title>Sun 00:00 — 7</title></circle>
+  <circle cx="54" cy="48" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="66" cy="48" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="78" cy="48" r="1.89" fill="#bf91f3"><title>Sun 03:00 — 2</title></circle>
+  <circle cx="90" cy="48" r="1.89" fill="#bf91f3"><title>Sun 04:00 — 2</title></circle>
+  <circle cx="102" cy="48" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="114" cy="48" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="126" cy="48" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="138" cy="48" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="150" cy="48" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="162" cy="48" r="1.89" fill="#bf91f3"><title>Sun 10:00 — 2</title></circle>
+  <circle cx="174" cy="48" r="1.50" fill="#bf91f3"><title>Sun 11:00 — 1</title></circle>
+  <circle cx="186" cy="48" r="1.89" fill="#bf91f3"><title>Sun 12:00 — 2</title></circle>
+  <circle cx="198" cy="48" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="210" cy="48" r="1.50" fill="#bf91f3"><title>Sun 14:00 — 1</title></circle>
+  <circle cx="222" cy="48" r="1.50" fill="#bf91f3"><title>Sun 15:00 — 1</title></circle>
+  <circle cx="234" cy="48" r="2.31" fill="#bf91f3"><title>Sun 16:00 — 3</title></circle>
+  <circle cx="246" cy="48" r="1.89" fill="#bf91f3"><title>Sun 17:00 — 2</title></circle>
+  <circle cx="258" cy="48" r="1.50" fill="#bf91f3"><title>Sun 18:00 — 1</title></circle>
+  <circle cx="270" cy="48" r="1.89" fill="#bf91f3"><title>Sun 19:00 — 2</title></circle>
+  <circle cx="282" cy="48" r="1.50" fill="#bf91f3"><title>Sun 20:00 — 1</title></circle>
+  <circle cx="294" cy="48" r="2.31" fill="#bf91f3"><title>Sun 21:00 — 3</title></circle>
+  <circle cx="306" cy="48" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="318" cy="48" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <text x="34" y="69" font-size="10" fill="#bf91f3" text-anchor="end">Mon</text>
+  <circle cx="42" cy="65" r="1.89" fill="#bf91f3"><title>Mon 00:00 — 2</title></circle>
+  <circle cx="54" cy="65" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="66" cy="65" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="78" cy="65" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="90" cy="65" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="102" cy="65" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="114" cy="65" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="126" cy="65" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="138" cy="65" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="150" cy="65" r="1.50" fill="#bf91f3"><title>Mon 09:00 — 1</title></circle>
+  <circle cx="162" cy="65" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="174" cy="65" r="1.50" fill="#bf91f3"><title>Mon 11:00 — 1</title></circle>
+  <circle cx="186" cy="65" r="3.27" fill="#bf91f3"><title>Mon 12:00 — 6</title></circle>
+  <circle cx="198" cy="65" r="3.53" fill="#bf91f3"><title>Mon 13:00 — 7</title></circle>
+  <circle cx="210" cy="65" r="1.89" fill="#bf91f3"><title>Mon 14:00 — 2</title></circle>
+  <circle cx="222" cy="65" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="234" cy="65" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="246" cy="65" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="258" cy="65" r="1.50" fill="#bf91f3"><title>Mon 18:00 — 1</title></circle>
+  <circle cx="270" cy="65" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="282" cy="65" r="2.31" fill="#bf91f3"><title>Mon 20:00 — 3</title></circle>
+  <circle cx="294" cy="65" r="1.89" fill="#bf91f3"><title>Mon 21:00 — 2</title></circle>
+  <circle cx="306" cy="65" r="1.89" fill="#bf91f3"><title>Mon 22:00 — 2</title></circle>
+  <circle cx="318" cy="65" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <text x="34" y="86" font-size="10" fill="#bf91f3" text-anchor="end">Tue</text>
+  <circle cx="42" cy="82" r="1.50" fill="#bf91f3"><title>Tue 00:00 — 1</title></circle>
+  <circle cx="54" cy="82" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="66" cy="82" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="78" cy="82" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="90" cy="82" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="102" cy="82" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="114" cy="82" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="126" cy="82" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="138" cy="82" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="150" cy="82" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="162" cy="82" r="1.89" fill="#bf91f3"><title>Tue 10:00 — 2</title></circle>
+  <circle cx="174" cy="82" r="1.50" fill="#bf91f3"><title>Tue 11:00 — 1</title></circle>
+  <circle cx="186" cy="82" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="198" cy="82" r="3.27" fill="#bf91f3"><title>Tue 13:00 — 6</title></circle>
+  <circle cx="210" cy="82" r="2.98" fill="#bf91f3"><title>Tue 14:00 — 5</title></circle>
+  <circle cx="222" cy="82" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="234" cy="82" r="1.50" fill="#bf91f3"><title>Tue 16:00 — 1</title></circle>
+  <circle cx="246" cy="82" r="1.50" fill="#bf91f3"><title>Tue 17:00 — 1</title></circle>
+  <circle cx="258" cy="82" r="1.89" fill="#bf91f3"><title>Tue 18:00 — 2</title></circle>
+  <circle cx="270" cy="82" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="282" cy="82" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="294" cy="82" r="3.53" fill="#bf91f3"><title>Tue 21:00 — 7</title></circle>
+  <circle cx="306" cy="82" r="1.50" fill="#bf91f3"><title>Tue 22:00 — 1</title></circle>
+  <circle cx="318" cy="82" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <text x="34" y="103" font-size="10" fill="#bf91f3" text-anchor="end">Wed</text>
+  <circle cx="42" cy="99" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="54" cy="99" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="66" cy="99" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="78" cy="99" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="90" cy="99" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="102" cy="99" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="114" cy="99" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="126" cy="99" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="138" cy="99" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="150" cy="99" r="2.31" fill="#bf91f3"><title>Wed 09:00 — 3</title></circle>
+  <circle cx="162" cy="99" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="174" cy="99" r="1.50" fill="#bf91f3"><title>Wed 11:00 — 1</title></circle>
+  <circle cx="186" cy="99" r="4.62" fill="#bf91f3"><title>Wed 12:00 — 12</title></circle>
+  <circle cx="198" cy="99" r="3.53" fill="#bf91f3"><title>Wed 13:00 — 7</title></circle>
+  <circle cx="210" cy="99" r="1.89" fill="#bf91f3"><title>Wed 14:00 — 2</title></circle>
+  <circle cx="222" cy="99" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="234" cy="99" r="2.67" fill="#bf91f3"><title>Wed 16:00 — 4</title></circle>
+  <circle cx="246" cy="99" r="4.81" fill="#bf91f3"><title>Wed 17:00 — 13</title></circle>
+  <circle cx="258" cy="99" r="3.27" fill="#bf91f3"><title>Wed 18:00 — 6</title></circle>
+  <circle cx="270" cy="99" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="282" cy="99" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="294" cy="99" r="1.89" fill="#bf91f3"><title>Wed 21:00 — 2</title></circle>
+  <circle cx="306" cy="99" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="318" cy="99" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <text x="34" y="120" font-size="10" fill="#bf91f3" text-anchor="end">Thu</text>
+  <circle cx="42" cy="116" r="1.50" fill="#bf91f3"><title>Thu 00:00 — 1</title></circle>
+  <circle cx="54" cy="116" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="66" cy="116" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="78" cy="116" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="90" cy="116" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="102" cy="116" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="114" cy="116" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="126" cy="116" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="138" cy="116" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="150" cy="116" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="162" cy="116" r="1.50" fill="#bf91f3"><title>Thu 10:00 — 1</title></circle>
+  <circle cx="174" cy="116" r="1.50" fill="#bf91f3"><title>Thu 11:00 — 1</title></circle>
+  <circle cx="186" cy="116" r="1.50" fill="#bf91f3"><title>Thu 12:00 — 1</title></circle>
+  <circle cx="198" cy="116" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="210" cy="116" r="1.50" fill="#bf91f3"><title>Thu 14:00 — 1</title></circle>
+  <circle cx="222" cy="116" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="234" cy="116" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="246" cy="116" r="1.50" fill="#bf91f3"><title>Thu 17:00 — 1</title></circle>
+  <circle cx="258" cy="116" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="270" cy="116" r="2.67" fill="#bf91f3"><title>Thu 19:00 — 4</title></circle>
+  <circle cx="282" cy="116" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="294" cy="116" r="1.50" fill="#bf91f3"><title>Thu 21:00 — 1</title></circle>
+  <circle cx="306" cy="116" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="318" cy="116" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <text x="34" y="137" font-size="10" fill="#bf91f3" text-anchor="end">Fri</text>
+  <circle cx="42" cy="133" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="54" cy="133" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="66" cy="133" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="78" cy="133" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="90" cy="133" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="102" cy="133" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="114" cy="133" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="126" cy="133" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="138" cy="133" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="150" cy="133" r="1.50" fill="#bf91f3"><title>Fri 09:00 — 1</title></circle>
+  <circle cx="162" cy="133" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="174" cy="133" r="1.89" fill="#bf91f3"><title>Fri 11:00 — 2</title></circle>
+  <circle cx="186" cy="133" r="1.89" fill="#bf91f3"><title>Fri 12:00 — 2</title></circle>
+  <circle cx="198" cy="133" r="2.67" fill="#bf91f3"><title>Fri 13:00 — 4</title></circle>
+  <circle cx="210" cy="133" r="2.31" fill="#bf91f3"><title>Fri 14:00 — 3</title></circle>
+  <circle cx="222" cy="133" r="1.89" fill="#bf91f3"><title>Fri 15:00 — 2</title></circle>
+  <circle cx="234" cy="133" r="1.50" fill="#bf91f3"><title>Fri 16:00 — 1</title></circle>
+  <circle cx="246" cy="133" r="2.31" fill="#bf91f3"><title>Fri 17:00 — 3</title></circle>
+  <circle cx="258" cy="133" r="1.89" fill="#bf91f3"><title>Fri 18:00 — 2</title></circle>
+  <circle cx="270" cy="133" r="1.89" fill="#bf91f3"><title>Fri 19:00 — 2</title></circle>
+  <circle cx="282" cy="133" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="294" cy="133" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="306" cy="133" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="318" cy="133" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <text x="34" y="154" font-size="10" fill="#bf91f3" text-anchor="end">Sat</text>
+  <circle cx="42" cy="150" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="54" cy="150" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="66" cy="150" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="78" cy="150" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="90" cy="150" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="102" cy="150" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="114" cy="150" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="126" cy="150" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="138" cy="150" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="150" cy="150" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="162" cy="150" r="1.50" fill="#bf91f3"><title>Sat 10:00 — 1</title></circle>
+  <circle cx="174" cy="150" r="2.31" fill="#bf91f3"><title>Sat 11:00 — 3</title></circle>
+  <circle cx="186" cy="150" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="198" cy="150" r="3.53" fill="#bf91f3"><title>Sat 13:00 — 7</title></circle>
+  <circle cx="210" cy="150" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="222" cy="150" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="234" cy="150" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="246" cy="150" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="258" cy="150" r="2.98" fill="#bf91f3"><title>Sat 18:00 — 5</title></circle>
+  <circle cx="270" cy="150" r="1.50" fill="#bf91f3"><title>Sat 19:00 — 1</title></circle>
+  <circle cx="282" cy="150" r="2.98" fill="#bf91f3"><title>Sat 20:00 — 5</title></circle>
+  <circle cx="294" cy="150" r="3.53" fill="#bf91f3"><title>Sat 21:00 — 7</title></circle>
+  <circle cx="306" cy="150" r="2.67" fill="#bf91f3"><title>Sat 22:00 — 4</title></circle>
+  <circle cx="318" cy="150" r="5.50" fill="#bf91f3"><title>Sat 23:00 — 17</title></circle>
+  <text x="42" y="169" font-size="10" fill="#bf91f3" text-anchor="middle">0</text>
+  <text x="78" y="169" font-size="10" fill="#bf91f3" text-anchor="middle">3</text>
+  <text x="114" y="169" font-size="10" fill="#bf91f3" text-anchor="middle">6</text>
+  <text x="150" y="169" font-size="10" fill="#bf91f3" text-anchor="middle">9</text>
+  <text x="186" y="169" font-size="10" fill="#bf91f3" text-anchor="middle">12</text>
+  <text x="222" y="169" font-size="10" fill="#bf91f3" text-anchor="middle">15</text>
+  <text x="258" y="169" font-size="10" fill="#bf91f3" text-anchor="middle">18</text>
+  <text x="294" y="169" font-size="10" fill="#bf91f3" text-anchor="middle">21</text>
+</svg>
